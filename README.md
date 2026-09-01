@@ -1,5 +1,11 @@
 # template-lib-apple
 
+[![](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2FBrent-Tunnicliff%2FREPLACE_ME%2Fbadge%3Ftype%3Dswift-versions)](https://swiftpackageindex.com/Brent-Tunnicliff/REPLACE_ME)
+[![](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2FBrent-Tunnicliff%2FREPLACE_ME%2Fbadge%3Ftype%3Dplatforms)](https://swiftpackageindex.com/Brent-Tunnicliff/REPLACE_ME)
+[![Pipeline](https://github.com/Brent-Tunnicliff/REPLACE_ME/actions/workflows/pipeline.yml/badge.svg)](https://github.com/Brent-Tunnicliff/REPLACE_ME/actions/workflows/pipeline.yml)
+[![Documentation](https://github.com/Brent-Tunnicliff/REPLACE_ME/actions/workflows/documentation.yml/badge.svg)](https://github.com/Brent-Tunnicliff/REPLACE_ME/actions/workflows/documentation.yml)
+[![](https://img.shields.io/github/license/Brent-Tunnicliff/REPLACE_ME)](https://github.com/Brent-Tunnicliff/REPLACE_ME/blob/main/LICENSE)
+
 Template as a base for all my Apple libraries.
 Project contains the package and a nested demo app `Demo/`.
 
