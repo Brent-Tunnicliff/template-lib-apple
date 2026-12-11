@@ -19,11 +19,10 @@ jobs:
       fail-fast: false
       matrix:
         target: [
-          { platform: "iOS", simulator_version: "27" },
-          { platform: "tvOS", simulator_version: "27" },
-          # An issue with the runners means I need to define the minor version number for watchOS.
+          { platform: "iOS", simulator_version: "27.2" },
+          { platform: "tvOS", simulator_version: "27.2" },
           { platform: "watchOS", simulator_version: "27.2" },
-          { platform: "visionOS", simulator_version: "27" },
+          { platform: "visionOS", simulator_version: "27.2" },
 
           # macOS runs on the host and doesn't need a simulator.
           { platform: "macOS", simulator_version: "" }
