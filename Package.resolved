@@ -1,5 +1,5 @@
 {
-  "originHash" : "21dafc22557d1a6419e0ede716e3c015e72d43426337df4d10184277bd99b51b",
+  "originHash" : "b6d0e1dba46e7205ded20b54bf90420845747a0648d7dc62aec0ea62202434e7",
   "pins" : [
     {
       "identity" : "swift-docc-plugin",
@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Brent-Tunnicliff/swift-format-plugin",
       "state" : {
-        "revision" : "379a66d11cff80755e0414f78ed2c4219100af3b",
-        "version" : "2.0.5"
+        "revision" : "5178f3c4290d30dbf7b8e0b87857758f1f1c3a4c",
+        "version" : "3.0.0"
       }
     }
   ],
