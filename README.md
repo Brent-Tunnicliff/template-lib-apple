@@ -7,9 +7,6 @@
 [![](https://img.shields.io/github/license/Brent-Tunnicliff/REPLACE_ME)](https://github.com/Brent-Tunnicliff/REPLACE_ME/blob/main/LICENSE)
 
 Template as a base for all my Apple libraries.
-Project contains the package and a nested demo app `Demo/`.
-
-If you want to run the Demo app, open its project file `Demo/Demo.xcodeproj`.
 
 After generating the repository find all cases of `REPLACE_ME` and `REPLACE-ME` and rename them.
 
