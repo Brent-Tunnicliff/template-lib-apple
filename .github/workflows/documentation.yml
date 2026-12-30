@@ -1,4 +1,4 @@
-# Copyright © 2026 Brent Tunnicliff <brent@tunnicliff.dev>
+# Copyright © 2027 Brent Tunnicliff <brent@tunnicliff.dev>
 
 # This workflow is responsible for building and publishing the documentation.
 # It is expected to run for changes to main branch after the Pipeline workflow succeeds.
